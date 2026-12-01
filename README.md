@@ -152,7 +152,7 @@ python -m http.server 8080
 
 ### Workflow in short:
 - Downloads shellcode from a remote URL (value is set in the loader.go file on line 163).
-- Uses the [BananaPhone](https://github.com/C-Sto/BananaPhone) library to perform direct system calls without using Windows standard API directly - Evasion!
+- Uses the [BananaPhone](https://github.com/C-Sto/BananaPhone) library to perform direct system calls rather than calling the standard Windows API.
 - Allocates memory with PAGE_EXECUTE_READWRITE permissions.
 - Writes the downloaded shellcode to the allocated memory.
 - Executes the shellcode by creating a new thread!
